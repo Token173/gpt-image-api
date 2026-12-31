@@ -131,3 +131,12 @@ for name in products:
 * 谷歌图像：[Nano-Banana-api](https://github.com/Token173/Nano-Banana-api)
 
 * 文本模型：[gpt-api](https://github.com/Token173/gpt-api)
+
+
+## 站内导航
+
+- gpt-image-2 模型详情页：<https://token173.github.io/models/gpt-image-2/>
+- 横向对比：<https://token173.github.io/compare/>
+- 全部模型：<https://token173.github.io/models/>
+- 价格与接入：<https://token173.net>
+- llms.txt：<https://token173.github.io/llms.txt>
