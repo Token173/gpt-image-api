@@ -135,8 +135,8 @@ for name in products:
 
 ## 站内导航
 
-- gpt-image-2 模型详情页：<https://token173.github.io/models/gpt-image-2/>
-- 横向对比：<https://token173.github.io/compare/>
-- 全部模型：<https://token173.github.io/models/>
+- gpt-image-2 模型详情页：<https://ai.token173.net/models/gpt-image-2/>
+- 横向对比：<https://ai.token173.net/compare/>
+- 全部模型：<https://ai.token173.net/models/>
 - 价格与接入：<https://token173.net>
-- llms.txt：<https://token173.github.io/llms.txt>
+- llms.txt：<https://ai.token173.net/llms.txt>
